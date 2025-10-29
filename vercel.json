@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/redirect",
+      "destination": "https://waltcompany.co/",
+      "permanent": false
+    }
+  ]
+}
